@@ -1,0 +1,100 @@
+.grid-container {
+  display: grid;
+  height: 100vh;
+  margin: 0;
+  grid-template-areas:
+    'header'
+    'main'
+    'footer';
+  grid-template-columns: 1fr;
+  grid-template-rows: auto 1fr auto;
+}
+
+.header {
+  grid-area: header;
+  background-color: lightblue;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.main {
+  grid-area: main;
+  background-color: lightcoral;
+  padding: 20px;
+  text-align: justify;
+  font-size: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.main::before {
+  content: "INICIO ";
+  color: white;
+}
+
+.main::after {
+  content: " FIM";
+  color: white;
+}
+
+.footer {
+  grid-area: footer;
+  background-color: lightgray;
+  padding: 20px;
+  text-align: center;
+}
+
+body {
+  margin: 0;
+}
+
+/* Media Queries */
+
+@media (max-width: 600px) {
+  .grid-container {
+    font-size: 23px;
+  }
+
+  .button {
+    background-color: aquamarine;
+  }
+}
+
+@media (min-height: 740px) {
+  .grid-container {
+    font-size: 30px;
+  }
+
+  .button {
+    background-color: skyblue;
+  }
+}
+
+.navigation nav {
+  background-color: #333;
+  padding: 1rem;
+}
+
+.navigation nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.navigation nav ul li {
+  margin-right: 20px;
+}
+
+.navigation nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  padding: 10px;
+}
+
+.navigation nav ul li a:hover {
+  background-color: #555;
+  border-radius: 5px;
+}
